@@ -6,6 +6,7 @@ COPY ["Money.Api/Money.Api.csproj", "Money.Api/"]
 COPY ["Money.Application/Money.Application.csproj", "Money.Application/"]
 COPY ["Money.Domain/Money.Domain.csproj", "Money.Domain/"]
 COPY ["Money.Infrastructure/Money.Infrastructure.csproj", "Money.Infrastructure/"]
+
 RUN dotnet restore "Money.Api/Money.Api.csproj"
 
 COPY . .
