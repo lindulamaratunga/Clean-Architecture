@@ -11,6 +11,7 @@ RUN dotnet restore "Money.Api/Money.Api.csproj"
 
 COPY . .
 WORKDIR /src/Money.Api
+
 RUN dotnet publish "Money.Api.csproj" -c Release -o /app/publish /p:UseAppHost=false
 
 # Runtime stage
